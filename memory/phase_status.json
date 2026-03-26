@@ -1,0 +1,45 @@
+{
+  "phase1_legal": {
+    "status": "not_started",
+    "milestones": {
+      "M1_ibama_understood": false,
+      "M2_unesco_rules_clear": false
+    },
+    "dependencies": []
+  },
+  "phase2_logistics": {
+    "status": "not_started",
+    "milestones": {
+      "M3_flight_routing": false,
+      "M4_trip_timeline": false,
+      "M5_accommodation": false
+    },
+    "dependencies": []
+  },
+  "phase3_health": {
+    "status": "not_started",
+    "milestones": {
+      "M6_health_complete": false
+    },
+    "dependencies": []
+  },
+  "phase4_comms": {
+    "status": "not_started",
+    "milestones": {
+      "M7_institutional_email": false,
+      "M7b_camila_whatsapp": false,
+      "M8_pousada_inquiry": false
+    },
+    "dependencies": []
+  },
+  "phase5_language": {
+    "status": "not_started",
+    "milestones": {
+      "M9_curriculum_configured": false,
+      "M10_pronunciation_loop": false,
+      "M11_cron_schedule": false,
+      "M12_camila_phrase": false
+    },
+    "dependencies": []
+  }
+}
